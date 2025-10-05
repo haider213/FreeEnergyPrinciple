@@ -1,0 +1,45 @@
+# In-depth book configuration for interactive learning
+# See all options at: https://jupyterbook.org/en/stable/customize/config.html
+
+title: "The Free Energy Principle: A Computational Introduction"
+author: Jules
+logo: ""
+
+# Information about the repository
+repository:
+  url: "https://github.com/executable-research/jupyter-book"
+  path_to_book: "course"
+  branch: "main"
+
+# Define the execution environment for notebooks
+execute:
+  execute_notebooks: force
+  timeout: -1 # No timeout for long-running cells
+
+# Configure the book's HTML output
+html:
+  favicon: ""
+  use_edit_page_button: true
+  use_repository_button: true
+  use_issues_button: true
+  extra_navbar: "Powered by <a href='https://jupyterbook.org'>Jupyter Book</a>"
+  extra_footer: ""
+  home_page_in_navbar: true
+  baseurl: ""
+  comments:
+    hypothesis: false
+    utterances: false
+  analytics:
+    google_analytics_id: ""
+
+# Advanced features for a richer experience
+sphinx:
+  extra_extensions:
+    - sphinx_thebe
+    - sphinx_comments
+    - sphinx_external_toc
+    - sphinx.ext.intersphinx
+    - sphinx_design
+  config:
+    html_theme_options:
+      announcement: "This book is a work in progress. Feedback is welcome!"

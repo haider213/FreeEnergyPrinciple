@@ -1,0 +1,2 @@
+# Ignore Jupyter Book build artifacts
+course/_build/

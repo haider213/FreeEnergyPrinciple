@@ -1,0 +1,9 @@
+# Table of contents
+# Learn more at https://jupyterbook.org/customize/toc.html
+
+format: jb-book
+root: 01-introduction
+chapters:
+- file: 02-data-processing
+- file: 03-ml-models
+- file: 04-evaluation
